@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24 05:52",
+  "generated": "2026-12-01 10:36",
   "current_year": 2026,
   "index_name": "Administrative Data Coverage Index",
   "source": "ILOSTAT (ilostat.ilo.org)",
@@ -5295,10 +5295,10 @@
       "country": "Mexico",
       "region": "Americas",
       "coverage": 50.0,
-      "frequency": 55.0,
-      "recency": 72.7,
-      "latest_year": 2022,
-      "latest_period": "2021",
+      "frequency": 75.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
       "best_periodicity": "A",
       "periodicities": [
         "A"
@@ -5308,12 +5308,12 @@
       "pending": null,
       "sources": [
         {
-          "name": "ADM - Administrative Records of the Federal Office for conciliation and arbitration",
-          "latest": 2022
+          "name": "ADM-IR - Mexican Social Security Institute statistical report",
+          "latest": 2025
         },
         {
-          "name": "ADM-IR - Mexican Social Security Institute statistical report",
-          "latest": 2021
+          "name": "ADM - Administrative Records of the Federal Office for conciliation and arbitration",
+          "latest": 2022
         },
         {
           "name": "ADM - Administrative Records of the Secretariat for Labour and Social security",
@@ -5348,7 +5348,7 @@
         },
         "INJ_FATL_ECO_RT": {
           "covered": true,
-          "latest": 2021,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -5357,7 +5357,7 @@
         },
         "INJ_NFTL_ECO_RT": {
           "covered": true,
-          "latest": 2021,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -6230,8 +6230,8 @@
       "region": "Europe and Central Asia",
       "coverage": 50.0,
       "frequency": 75.0,
-      "recency": 90.9,
-      "latest_year": 2024,
+      "recency": 100.0,
+      "latest_year": 2025,
       "latest_period": "2024",
       "best_periodicity": "A",
       "periodicities": [
@@ -6243,7 +6243,7 @@
       "sources": [
         {
           "name": "ADM - Records of the National Mediation Office",
-          "latest": 2024
+          "latest": 2025
         },
         {
           "name": "ADM - Swedish injury database",
@@ -6301,7 +6301,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7540,8 +7540,8 @@
       "region": "Americas",
       "coverage": 20.0,
       "frequency": 15.0,
-      "recency": 81.8,
-      "latest_year": 2023,
+      "recency": 100.0,
+      "latest_year": 2025,
       "latest_period": null,
       "best_periodicity": "irregular",
       "periodicities": [
@@ -7553,7 +7553,7 @@
       "sources": [
         {
           "name": "ADM - Labour Relations Records",
-          "latest": 2023
+          "latest": 2025
         }
       ],
       "indicators": {
@@ -7603,7 +7603,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -9478,8 +9478,8 @@
       "region": "Africa",
       "coverage": 10.0,
       "frequency": 15.0,
-      "recency": 72.7,
-      "latest_year": 2022,
+      "recency": 100.0,
+      "latest_year": 2025,
       "latest_period": null,
       "best_periodicity": "irregular",
       "periodicities": [
@@ -9491,7 +9491,7 @@
       "sources": [
         {
           "name": "ADM - Administrative records and related sources",
-          "latest": 2022
+          "latest": 2025
         }
       ],
       "indicators": {
@@ -9539,7 +9539,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2022,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
