@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 10:36",
+  "generated": "2026-12-08 07:31",
   "current_year": 2026,
   "index_name": "Administrative Data Coverage Index",
   "source": "ILOSTAT (ilostat.ilo.org)",
@@ -1516,19 +1516,23 @@
       "iso3": "AND",
       "country": "Andorra",
       "region": "Europe and Central Asia",
-      "coverage": 0.0,
-      "frequency": 30.0,
-      "recency": 0.0,
-      "latest_year": 2008,
-      "latest_period": "2008",
+      "coverage": 30.0,
+      "frequency": 55.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
       "best_periodicity": "A",
       "periodicities": [
         "A"
       ],
-      "n_covered": 0,
+      "n_covered": 2,
       "n_total": 7,
       "pending": null,
       "sources": [
+        {
+          "name": "ADM - Social Security Service",
+          "latest": 2025
+        },
         {
           "name": "ADM - Other Administrative records and related sources",
           "latest": 2008
@@ -1559,17 +1563,21 @@
           "via": null
         },
         "INJ_FATL_ECO_RT": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
           "via": null
         },
         "INJ_NFTL_ECO_RT": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
           "via": null
         },
         "STR_DAYS_ECO_NB": {
@@ -2959,10 +2967,10 @@
       "country": "Brazil",
       "region": "Americas",
       "coverage": 50.0,
-      "frequency": 40.0,
-      "recency": 27.3,
-      "latest_year": 2017,
-      "latest_period": "2017",
+      "frequency": 60.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
       "best_periodicity": "A",
       "periodicities": [
         "A"
@@ -2972,8 +2980,12 @@
       "pending": null,
       "sources": [
         {
+          "name": "ADM - Official estimates based on data from MET, ESocial and CAT",
+          "latest": 2025
+        },
+        {
           "name": "ADM-IR - Insurance Records",
-          "latest": 2017
+          "latest": 2024
         },
         {
           "name": "ADM - Other Administrative records and related sources",
@@ -3008,7 +3020,7 @@
         },
         "INJ_FATL_ECO_RT": {
           "covered": true,
-          "latest": 2011,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -3017,7 +3029,7 @@
         },
         "INJ_NFTL_ECO_RT": {
           "covered": true,
-          "latest": 2017,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -3035,7 +3047,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2013,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -4144,8 +4156,8 @@
       "region": "Europe and Central Asia",
       "coverage": 40.0,
       "frequency": 75.0,
-      "recency": 90.9,
-      "latest_year": 2024,
+      "recency": 100.0,
+      "latest_year": 2025,
       "latest_period": "2024",
       "best_periodicity": "A",
       "periodicities": [
@@ -4156,12 +4168,12 @@
       "pending": null,
       "sources": [
         {
-          "name": "ADM - Federation of Accidents Insurance Institutions Records",
-          "latest": 2024
+          "name": "ADM - Records of the Ministry of Social Affairs and Health",
+          "latest": 2025
         },
         {
-          "name": "ADM - Records of the Ministry of Social Affairs and Health",
-          "latest": 2022
+          "name": "ADM - Federation of Accidents Insurance Institutions Records",
+          "latest": 2024
         },
         {
           "name": "ADM-IR - Insurance Records",
@@ -4217,7 +4229,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2022,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -6481,6 +6493,94 @@
       }
     },
     {
+      "iso3": "TTO",
+      "country": "Trinidad and Tobago",
+      "region": "Americas",
+      "coverage": 30.0,
+      "frequency": 50.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
+      "best_periodicity": "A",
+      "periodicities": [
+        "A"
+      ],
+      "n_covered": 2,
+      "n_total": 7,
+      "pending": null,
+      "sources": [
+        {
+          "name": "ADM - Occupational Safety and Health Agency, MLSMED",
+          "latest": 2025
+        },
+        {
+          "name": "ADM - Work stoppages records",
+          "latest": 2010
+        },
+        {
+          "name": "ADM - Labour Relations Records",
+          "latest": 2004
+        }
+      ],
+      "indicators": {
+        "UNE_TUNE_SEX_AGE_NB": {
+          "covered": false,
+          "latest": null,
+          "periodicity": null,
+          "periodicities": [],
+          "via": null
+        },
+        "EMP_TEMP_SEX_ECO_NB": {
+          "covered": false,
+          "latest": null,
+          "periodicity": null,
+          "periodicities": [],
+          "via": null
+        },
+        "EAR_EMTA_SEX_ECO_CUR_NB": {
+          "covered": false,
+          "latest": null,
+          "periodicity": null,
+          "periodicities": [],
+          "via": null
+        },
+        "INJ_FATL_ECO_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "INJ_NFTL_ECO_RT": {
+          "covered": true,
+          "latest": 2025,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "STR_DAYS_ECO_NB": {
+          "covered": false,
+          "latest": 2010,
+          "periodicity": "A",
+          "periodicities": [
+            "A"
+          ],
+          "via": null
+        },
+        "LAI_INSP_SEX_NB": {
+          "covered": false,
+          "latest": null,
+          "periodicity": null,
+          "periodicities": [],
+          "via": null
+        }
+      }
+    },
+    {
       "iso3": "TUN",
       "country": "Tunisia",
       "region": "Africa",
@@ -6915,10 +7015,10 @@
       "country": "South Africa",
       "region": "Africa",
       "coverage": 50.0,
-      "frequency": 35.0,
-      "recency": 90.9,
-      "latest_year": 2024,
-      "latest_period": "2024",
+      "frequency": 50.0,
+      "recency": 100.0,
+      "latest_year": 2025,
+      "latest_period": "2025",
       "best_periodicity": "A",
       "periodicities": [
         "A"
@@ -6929,7 +7029,7 @@
       "sources": [
         {
           "name": "ADM - Administrative Records",
-          "latest": 2024
+          "latest": 2025
         },
         {
           "name": "ADM - Labour Relations Records",
@@ -6960,7 +7060,7 @@
         },
         "INJ_FATL_ECO_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -6969,7 +7069,7 @@
         },
         "INJ_NFTL_ECO_RT": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -6987,7 +7087,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2024,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -7928,8 +8028,8 @@
       "region": "Europe and Central Asia",
       "coverage": 20.0,
       "frequency": 15.0,
-      "recency": 81.8,
-      "latest_year": 2023,
+      "recency": 100.0,
+      "latest_year": 2025,
       "latest_period": null,
       "best_periodicity": "irregular",
       "periodicities": [
@@ -7941,7 +8041,7 @@
       "sources": [
         {
           "name": "ADM - National Employment Rights Records",
-          "latest": 2023
+          "latest": 2025
         }
       ],
       "indicators": {
@@ -7991,7 +8091,7 @@
         },
         "LAI_INSP_SEX_NB": {
           "covered": true,
-          "latest": 2023,
+          "latest": 2025,
           "periodicity": "A",
           "periodicities": [
             "A"
@@ -9219,86 +9319,6 @@
         "STR_DAYS_ECO_NB": {
           "covered": true,
           "latest": 2017,
-          "periodicity": "A",
-          "periodicities": [
-            "A"
-          ],
-          "via": null
-        },
-        "LAI_INSP_SEX_NB": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        }
-      }
-    },
-    {
-      "iso3": "TTO",
-      "country": "Trinidad and Tobago",
-      "region": "Americas",
-      "coverage": 0.0,
-      "frequency": 15.0,
-      "recency": 0.0,
-      "latest_year": 2010,
-      "latest_period": null,
-      "best_periodicity": "irregular",
-      "periodicities": [
-        "A"
-      ],
-      "n_covered": 0,
-      "n_total": 7,
-      "pending": null,
-      "sources": [
-        {
-          "name": "ADM - Work stoppages records",
-          "latest": 2010
-        },
-        {
-          "name": "ADM - Labour Relations Records",
-          "latest": 2004
-        }
-      ],
-      "indicators": {
-        "UNE_TUNE_SEX_AGE_NB": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        },
-        "EMP_TEMP_SEX_ECO_NB": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        },
-        "EAR_EMTA_SEX_ECO_CUR_NB": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        },
-        "INJ_FATL_ECO_RT": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        },
-        "INJ_NFTL_ECO_RT": {
-          "covered": false,
-          "latest": null,
-          "periodicity": null,
-          "periodicities": [],
-          "via": null
-        },
-        "STR_DAYS_ECO_NB": {
-          "covered": false,
-          "latest": 2010,
           "periodicity": "A",
           "periodicities": [
             "A"
